@@ -1,0 +1,12 @@
+[
+  {
+    "produceName": "Beans",
+    "tonnage": 25,
+    "cost": 1500
+  },
+  {
+    "produceName": "Maize",
+    "tonnage": 30,
+    "cost": 30000
+  }
+]
